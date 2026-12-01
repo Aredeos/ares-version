@@ -1,0 +1,50 @@
+{
+    "id":  "Ares",
+    "inheritsFrom":  "1.8.9",
+    "jar":  "1.8.9",
+    "type":  "release",
+    "mainClass":  "net.minecraft.launchwrapper.Launch",
+    "minecraftArguments":  "--username ${auth_player_name} --version ${version_name} --gameDir ${game_directory} --assetsDir ${assets_root} --assetIndex ${assets_index_name} --uuid ${auth_uuid} --accessToken ${auth_access_token} --userProperties ${user_properties} --userType ${user_type} --tweakClass optifine.OptiFineTweaker --tweakClass xyz.daikirai.standalone.launch.ClientTweaker",
+    "javaVersion":  {
+                        "majorVersion":  8,
+                        "component":  "jre-legacy"
+                    },
+    "libraries":  [
+                      {
+                          "name":  "local.ares:runtime:1.8.9",
+                          "downloads":  {
+                                            "artifact":  {
+                                                             "path":  "local/ares/runtime/1.8.9/runtime-1.8.9.jar",
+                                                             "size":  11308450,
+                                                             "sha1":  "3470f8b48e4a1e3746b71e354bf0a935d4e52498"
+                                                         }
+                                        }
+                      },
+                      {
+                          "name":  "local.ares:mixin:0.7.11",
+                          "downloads":  {
+                                            "artifact":  {
+                                                             "path":  "local/ares/mixin/0.7.11/mixin-0.7.11.jar",
+                                                             "size":  1017668,
+                                                             "sha1":  "7a670207bdb97db418118ad1e9bb42424ff3776d"
+                                                         }
+                                        }
+                      },
+                      {
+                          "name":  "org.ow2.asm:asm-all:5.0.3",
+                          "downloads":  {
+                                            "artifact":  {
+                                                             "path":  "org/ow2/asm/asm-all/5.0.3/asm-all-5.0.3.jar",
+                                                             "size":  241639,
+                                                             "sha1":  "4333508b8dd8ee72aa4e39afa713b3a74579b773"
+                                                         }
+                                        }
+                      },
+                      {
+                          "name":  "optifine:OptiFine:1.8.9_HD_U_M5"
+                      },
+                      {
+                          "name":  "optifine:launchwrapper-of:2.2"
+                      }
+                  ]
+}
