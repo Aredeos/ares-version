@@ -15,8 +15,8 @@
                           "downloads":  {
                                             "artifact":  {
                                                              "path":  "local/ares/runtime/1.8.9/runtime-1.8.9.jar",
-                                                             "size":  11399230,
-                                                             "sha1":  "d6a8bebcf037ea9b080026b155dc1d051e5aed5b"
+                                                             "size":  11309624,
+                                                             "sha1":  "b6ebbed7a1483db76c0cae9a018b15bd7328fed5"
                                                          }
                                         }
                       },
