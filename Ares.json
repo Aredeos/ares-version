@@ -1,100 +1,100 @@
 {
-  "id": "Ares",
-  "inheritsFrom": "1.8.9",
-  "jar": "1.8.9",
-  "type": "release",
-  "mainClass": "xyz.daikirai.standalone.launch.ClientBootstrap",
-  "minecraftArguments": "--username ${auth_player_name} --version ${version_name} --gameDir ${game_directory} --assetsDir ${assets_root} --assetIndex ${assets_index_name} --uuid ${auth_uuid} --accessToken ${auth_access_token} --userProperties ${user_properties} --userType ${user_type} --tweakClass optifine.OptiFineTweaker --tweakClass xyz.daikirai.standalone.launch.ClientTweaker",
-  "javaVersion": {
-    "component": "java-runtime-gamma",
-    "majorVersion": 17
-  },
-  "libraries": [
-    {
-      "downloads": {
-        "artifact": {
-          "path": "local/ares/runtime/1.8.9/runtime-1.8.9.jar",
-          "sha1": "2192507bd9df6679f129d0d21f7c96917c7a25f3",
-          "size": 11318911
-        }
-      },
-      "name": "local.ares:runtime:1.8.9"
-    },
-    {
-      "downloads": {
-        "artifact": {
-          "path": "org/spongepowered/mixin/0.8.7/mixin-0.8.7.jar",
-          "sha1": "8ab114ac385e6dbdad5efafe28aba4df8120915f",
-          "size": 1134454
-        }
-      },
-      "name": "org.spongepowered:mixin:0.8.7"
-    },
-    {
-      "downloads": {
-        "artifact": {
-          "path": "javax/annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2.jar",
-          "sha1": "934c04d3cfef185a8008e7bf34331b79730a9d43",
-          "size": 26586
-        }
-      },
-      "name": "javax.annotation:javax.annotation-api:1.3.2"
-    },
-    {
-      "downloads": {
-        "artifact": {
-          "path": "org/ow2/asm/asm/9.9/asm-9.9.jar",
-          "sha1": "c29635c8a7afa03d74b33c1884df8abb2b3f3dcc",
-          "size": 126122
-        }
-      },
-      "name": "org.ow2.asm:asm:9.9"
-    },
-    {
-      "downloads": {
-        "artifact": {
-          "path": "org/ow2/asm/asm-tree/9.9/asm-tree-9.9.jar",
-          "sha1": "f8de6eead6d24dd0f45bd065bbe112b2cda6ea21",
-          "size": 51947
-        }
-      },
-      "name": "org.ow2.asm:asm-tree:9.9"
-    },
-    {
-      "downloads": {
-        "artifact": {
-          "path": "org/ow2/asm/asm-commons/9.9/asm-commons-9.9.jar",
-          "sha1": "db9165a3bf908ded6b08612d583a15d1d0c7bda0",
-          "size": 74348
-        }
-      },
-      "name": "org.ow2.asm:asm-commons:9.9"
-    },
-    {
-      "downloads": {
-        "artifact": {
-          "path": "org/ow2/asm/asm-analysis/9.9/asm-analysis-9.9.jar",
-          "sha1": "0bf4fa6e66638851c1cd22c2caea0c3ee5d5f437",
-          "size": 35149
-        }
-      },
-      "name": "org.ow2.asm:asm-analysis:9.9"
-    },
-    {
-      "downloads": {
-        "artifact": {
-          "path": "org/ow2/asm/asm-util/9.9/asm-util-9.9.jar",
-          "sha1": "42fdfc0508b43807c8078d6e82ecff2ce2112ae8",
-          "size": 94565
-        }
-      },
-      "name": "org.ow2.asm:asm-util:9.9"
-    },
-    {
-      "name": "optifine:OptiFine:1.8.9_HD_U_M5"
-    },
-    {
-      "name": "optifine:launchwrapper-of:2.2"
-    }
-  ]
+    "id":  "Ares",
+    "inheritsFrom":  "1.8.9",
+    "jar":  "1.8.9",
+    "type":  "release",
+    "mainClass":  "xyz.daikirai.standalone.launch.ClientBootstrap",
+    "minecraftArguments":  "--username ${auth_player_name} --version ${version_name} --gameDir ${game_directory} --assetsDir ${assets_root} --assetIndex ${assets_index_name} --uuid ${auth_uuid} --accessToken ${auth_access_token} --userProperties ${user_properties} --userType ${user_type} --tweakClass optifine.OptiFineTweaker --tweakClass xyz.daikirai.standalone.launch.ClientTweaker",
+    "javaVersion":  {
+                        "majorVersion":  17,
+                        "component":  "java-runtime-gamma"
+                    },
+    "libraries":  [
+                      {
+                          "name":  "local.ares:runtime:1.8.9",
+                          "downloads":  {
+                                            "artifact":  {
+                                                             "path":  "local/ares/runtime/1.8.9/runtime-1.8.9.jar",
+                                                             "size":  11332826,
+                                                             "sha1":  "69b1ea90ead46b7911d83914f572fca321f0a9f0"
+                                                         }
+                                        }
+                      },
+                      {
+                          "name":  "org.spongepowered:mixin:0.8.7",
+                          "downloads":  {
+                                            "artifact":  {
+                                                             "path":  "org/spongepowered/mixin/0.8.7/mixin-0.8.7.jar",
+                                                             "size":  1134454,
+                                                             "sha1":  "8ab114ac385e6dbdad5efafe28aba4df8120915f"
+                                                         }
+                                        }
+                      },
+                      {
+                          "name":  "javax.annotation:javax.annotation-api:1.3.2",
+                          "downloads":  {
+                                            "artifact":  {
+                                                             "path":  "javax/annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2.jar",
+                                                             "size":  26586,
+                                                             "sha1":  "934c04d3cfef185a8008e7bf34331b79730a9d43"
+                                                         }
+                                        }
+                      },
+                      {
+                          "name":  "org.ow2.asm:asm:9.9",
+                          "downloads":  {
+                                            "artifact":  {
+                                                             "path":  "org/ow2/asm/asm/9.9/asm-9.9.jar",
+                                                             "size":  126122,
+                                                             "sha1":  "c29635c8a7afa03d74b33c1884df8abb2b3f3dcc"
+                                                         }
+                                        }
+                      },
+                      {
+                          "name":  "org.ow2.asm:asm-tree:9.9",
+                          "downloads":  {
+                                            "artifact":  {
+                                                             "path":  "org/ow2/asm/asm-tree/9.9/asm-tree-9.9.jar",
+                                                             "size":  51947,
+                                                             "sha1":  "f8de6eead6d24dd0f45bd065bbe112b2cda6ea21"
+                                                         }
+                                        }
+                      },
+                      {
+                          "name":  "org.ow2.asm:asm-commons:9.9",
+                          "downloads":  {
+                                            "artifact":  {
+                                                             "path":  "org/ow2/asm/asm-commons/9.9/asm-commons-9.9.jar",
+                                                             "size":  74348,
+                                                             "sha1":  "db9165a3bf908ded6b08612d583a15d1d0c7bda0"
+                                                         }
+                                        }
+                      },
+                      {
+                          "name":  "org.ow2.asm:asm-analysis:9.9",
+                          "downloads":  {
+                                            "artifact":  {
+                                                             "path":  "org/ow2/asm/asm-analysis/9.9/asm-analysis-9.9.jar",
+                                                             "size":  35149,
+                                                             "sha1":  "0bf4fa6e66638851c1cd22c2caea0c3ee5d5f437"
+                                                         }
+                                        }
+                      },
+                      {
+                          "name":  "org.ow2.asm:asm-util:9.9",
+                          "downloads":  {
+                                            "artifact":  {
+                                                             "path":  "org/ow2/asm/asm-util/9.9/asm-util-9.9.jar",
+                                                             "size":  94565,
+                                                             "sha1":  "42fdfc0508b43807c8078d6e82ecff2ce2112ae8"
+                                                         }
+                                        }
+                      },
+                      {
+                          "name":  "optifine:OptiFine:1.8.9_HD_U_M5"
+                      },
+                      {
+                          "name":  "optifine:launchwrapper-of:2.2"
+                      }
+                  ]
 }
